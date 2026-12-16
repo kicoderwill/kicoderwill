@@ -13,7 +13,7 @@
 
 <br/>
 
-> **「用 Java 构建可靠的系统，用 Agent 拓展智能的边界。」** <img src="./assets/coffee.gif" width="26" />
+> **「用 Java 构建可靠的系统，用 Agent 拓展智能的边界。」** <img src="./assets/coffee-ddroid.gif" width="26" />
 
 </div>
 
@@ -42,7 +42,7 @@
 
 ---
 
-## <img src="./assets/penguin.gif" width="40" /> 每日一乐
+## <img src="./assets/penguin-ddroid.gif" width="40" /> 每日一乐
 
 <div align="center">
   <img src="https://readme-jokes.vercel.app/api?theme=highcontrast" alt="joke" />
