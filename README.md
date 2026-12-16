@@ -42,7 +42,7 @@
 
 ---
 
-## <img src="./assets/penguin.gif" width="26" /> 每日一乐
+## <img src="./assets/penguin.gif" width="40" /> 每日一乐
 
 <div align="center">
   <img src="https://readme-jokes.vercel.app/api?theme=highcontrast" alt="joke" />
