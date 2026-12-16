@@ -66,5 +66,4 @@
 <div align="center">
   <a href="https://github.com/kicoderwill?tab=repositories"><img src="https://img.shields.io/badge/⌨️-我的仓库-333?style=for-the-badge" /></a>
   <a href="https://code-review.top/"><img src="https://img.shields.io/badge/📝-我的博客-3FB950?style=for-the-badge" /></a>
-  <a href="https://github.com/kicoderwill/kicoderwill"><img src="https://img.shields.io/badge/🖥️-进入终端-3FB950?style=for-the-badge" /></a>
 </div>
