@@ -61,7 +61,7 @@
 
 ---
 
-## 📟 终端命令
+## 🚪 传送门
 
 <div align="center">
   <a href="https://github.com/kicoderwill?tab=repositories"><img src="https://img.shields.io/badge/⌨️-我的仓库-333?style=for-the-badge" /></a>
