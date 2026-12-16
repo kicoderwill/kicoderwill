@@ -13,11 +13,6 @@
 
 <br/>
 
-<!-- 访问计数器 -->
-<img src="https://komarev.com/ghpvc/?username=kicoderwill&label=访客&color=3FB950&style=flat-square" alt="visitors" />
-
-<br/>
-
 > ☕ **「用 Java 构建可靠的系统，用 Agent 拓展智能的边界。」** <img src="./assets/coffee.gif" width="26" />
 
 </div>
@@ -37,12 +32,12 @@
 ## 📊 GitHub 统计
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kicoderwill&show_icons=true&theme=merko&count_private=true&hide_title=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kicoderwill&layout=compact&theme=merko&hide_title=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=kicoderwill&show_icons=true&count_private=true&theme=merko&hide_border=true&bg_color=00000000&hide=issues,contribs" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kicoderwill&layout=compact&theme=merko&hide_border=true&bg_color=00000000&langs_count=6" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=kicoderwill&theme=merko&hide_border=true" alt="streak" />
+  <img src="https://streak-stats.demolab.com?user=kicoderwill&theme=merko&hide_border=true&background=00000000" alt="streak" />
 </div>
 
 ---
