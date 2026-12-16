@@ -1,9 +1,4 @@
-<!-- ============================================================
-     kicoderwill · 黑客终端
-     用法：把本文件重命名为 README.md，连同 assets/ 文件夹一起放进
-     名为 kicoderwill 的仓库（仓库名必须和 GitHub 用户名一致）。
-     改下面带 [改] 标记的地方即可，其余保持原样。
-============================================================ -->
+<!-- kicoderwill · 黑客终端 -->
 
 <div align="center">
 
@@ -53,8 +48,6 @@
 
 ## 🐍 贪吃蛇
 
-<!-- 需先在仓库开启 Action，见附带文件 .github/workflows/snake.yml -->
-<!-- 开启后，下面图片会变成会动的贪吃蛇 -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/kicoderwill/kicoderwill/output/github-contribution-grid-snake.svg" alt="snake" />
 </div>
