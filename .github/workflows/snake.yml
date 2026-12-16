@@ -1,0 +1,38 @@
+# 生成「贪吃蛇吃贡献图」的 GitHub Action
+# 使用方法：
+#   1. 在 kicoderwill/kicoderwill 仓库中，新建文件 .github/workflows/snake.yml，粘贴本文件全部内容
+#   2. 到仓库顶部 Actions 标签 → 左边选 "Generate Snake" → 右边 "Run workflow" 手动跑一次
+#   3. 跑完后，主页 README 里的贪吃蛇就会动起来（之后每 6 小时自动更新一次）
+
+name: Generate Snake
+
+on:
+  schedule:
+    # 每 6 小时自动更新一次
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+# 关键：给工作流写权限，让它能把生成的图片推回仓库
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+
+      - uses: Platane/snk@v3
+        id: snake
+        with:
+          github_user_name: kicoderwill
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
