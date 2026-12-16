@@ -32,12 +32,12 @@
 ## 📊 GitHub 统计
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kicoderwill&show_icons=true&count_private=true&theme=merko&hide_border=true&bg_color=00000000&hide=issues,contribs" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kicoderwill&layout=compact&theme=merko&hide_border=true&bg_color=00000000&langs_count=6" />
+  <img src="https://github-readme-stats.vercel.app/api?username=kicoderwill&show_icons=true&count_private=true&theme=highcontrast&hide_border=true&hide=issues,contribs" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kicoderwill&layout=compact&theme=highcontrast&hide_border=true&langs_count=6" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=kicoderwill&theme=merko&hide_border=true&background=00000000" alt="streak" />
+  <img src="https://streak-stats.demolab.com?user=kicoderwill&theme=highcontrast&hide_border=true" alt="streak" />
 </div>
 
 ---
@@ -45,13 +45,13 @@
 ## 📜 每日一乐<img src="./assets/heart.gif" width="22" />
 
 <div align="center">
-  <img src="https://readme-jokes.vercel.app/api?theme=merko" alt="joke" />
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" alt="quote" />
+  <img src="https://readme-jokes.vercel.app/api?theme=highcontrast" alt="joke" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=highcontrast" alt="quote" />
 </div>
 
 ---
 
-## 🐍 贪吃蛇（吃贡献图 · 可选）
+## 🐍 贪吃蛇
 
 <!-- 需先在仓库开启 Action，见附带文件 .github/workflows/snake.yml -->
 <!-- 开启后，下面图片会变成会动的贪吃蛇 -->
