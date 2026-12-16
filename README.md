@@ -1,41 +1,30 @@
 <!-- ============================================================
      kicoderwill · 黑客终端
-     用法：把本文件重命名为 README.md，放进名为 kicoderwill 的仓库
-     （仓库名必须和你的 GitHub 用户名完全一致：kicoderwill/kicoderwill）
+     用法：把本文件重命名为 README.md，连同 assets/ 文件夹一起放进
+     名为 kicoderwill 的仓库（仓库名必须和 GitHub 用户名一致）。
      改下面带 [改] 标记的地方即可，其余保持原样。
 ============================================================ -->
 
 <div align="center">
 
-<!-- 🖥️ 打字机标题：改 [改] 处文字，用 + 代替空格，用 ; 换行 -->
+<!-- 🖥️ 打字机标题 + 闪烁光标 -->
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=520&lines=%24+whoami+%E2%86%92+kicoderwill;Java+%C2%B7+Agent;Better+every+day" alt="Typing SVG" /></a>
+<img src="./assets/blink-cursor.gif" width="18" />
 
 <br/>
 
 <!-- 访问计数器 -->
 <img src="https://komarev.com/ghpvc/?username=kicoderwill&label=访客&color=3FB950&style=flat-square" alt="visitors" />
 
-<br/><br/>
+<br/>
 
-<!-- 黑客终端窗口 -->
-<pre align="center">
-┌──────────────────────────────────────────────┐
-│  ki@hacker:~$ whoami                        │
-│  > kicoderwill                              │
-│  ki@hacker:~$ cat ./about.md                │
-│  > Java Backend · AI Agent Engineer         │
-│  ki@hacker:~$ ./deploy.sh --prod            │
-│  > ████████████░░░░░░░░  60%  deploying...  │
-└──────────────────────────────────────────────┘
-</pre>
-
-> ☕ **「用 Java 构建可靠的系统，用 Agent 拓展智能的边界。」**
+> ☕ **「用 Java 构建可靠的系统，用 Agent 拓展智能的边界。」** <img src="./assets/coffee.gif" width="26" />
 
 </div>
 
 ---
 
-## 🖥️ 关于我（About Me）
+## 🖥️ 关于我（About Me）<img src="./assets/rocket.gif" width="26" />
 
 - 👤 **ID**：`kicoderwill`
 - 🧭 **方向**：Java 后端 · AI Agent 研发工程师
@@ -58,31 +47,7 @@
 
 ---
 
-## 🛠️ 技能栈（Skills）
-
-<!-- 改 [改] 的技能名和进度；▰ 满格，▱ 空格，10 格 = 100% -->
-
-```
-☕  Java · 后端服务开发        ▰▰▰▰▰▰▰▰▰▱  90%
-🤖  AI Agent · 研发 / 编排     ▰▰▰▰▰▰▰▰▱▱  80%
-🐍  Python · 脚本 / 工具       ▰▰▰▰▰▰▰▱▱▱  70%
-🐹  Go · 后端 / Webhook        ▰▰▰▰▰▰▱▱▱▱  60%
-🟨  JavaScript · 前端 / 工具   ▰▰▰▰▰▱▱▱▱▱  50%
-```
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/AI_Agent-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/飞书-3370FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-</div>
-
----
-
-## 📜 每日一乐
+## 📜 每日一乐<img src="./assets/heart.gif" width="22" />
 
 <div align="center">
   <img src="https://readme-jokes.vercel.app/api?theme=merko" alt="joke" />
