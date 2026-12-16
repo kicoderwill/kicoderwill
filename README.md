@@ -8,7 +8,7 @@
 <div align="center">
 
 <!-- 🖥️ 打字机标题：改 [改] 处文字，用 + 代替空格，用 ; 换行 -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=520&lines=%24+whoami+%E2%86%92+kicoderwill;Java+%E5%90%8E%E7%AB%AF+%C2%B7+AI+Agent+%E7%A0%94%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88;%E7%94%A8%E4%BB%A3%E7%A0%81%E6%9E%84%E5%BB%BA%E5%8F%AF%E9%9D%A0%E7%B3%BB%E7%BB%9F+%C2%B7+%E7%94%A8+Agent+%E6%8B%93%E5%B1%95%E6%99%BA%E8%83%BD%E8%BE%B9%E7%95%8C" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=520&lines=%24+whoami+%E2%86%92+kicoderwill;Java+%C2%B7+Agent;Better+every+day" alt="Typing SVG" /></a>
 
 <br/>
 
