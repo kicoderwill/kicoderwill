@@ -13,13 +13,13 @@
 
 <br/>
 
-> ☕ **「用 Java 构建可靠的系统，用 Agent 拓展智能的边界。」** <img src="./assets/coffee.gif" width="26" />
+> **「用 Java 构建可靠的系统，用 Agent 拓展智能的边界。」** <img src="./assets/coffee.gif" width="26" />
 
 </div>
 
 ---
 
-## 🖥️ 关于我（About Me）<img src="./assets/rocket.gif" width="26" />
+## <img src="./assets/rocket.gif" width="26" /> 关于我（About Me）
 
 - 👤 **ID**：`kicoderwill`
 - 🧭 **方向**：Java 后端 · AI Agent 研发工程师
@@ -42,7 +42,7 @@
 
 ---
 
-## 📜 每日一乐<img src="./assets/heart.gif" width="22" />
+## <img src="./assets/penguin.gif" width="26" /> 每日一乐
 
 <div align="center">
   <img src="https://readme-jokes.vercel.app/api?theme=highcontrast" alt="joke" />
