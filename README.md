@@ -13,7 +13,7 @@
 
 <br/>
 
-> **「用 Java 构建可靠的系统，用 Agent 拓展智能的边界。」** <img src="./assets/coffee-ddroid.gif" width="26" />
+> <img src="./assets/bat-ddroid.gif" width="26" /> **「用 Java 构建可靠的系统，用 Agent 拓展智能的边界。」** <img src="./assets/bat-ddroid.gif" width="26" />
 
 </div>
 
